@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  button, a {
+    touch-action: manipulation;
+  }
+
+  @media (max-width: 640px) {
+    input, textarea, select {
+      font-size: 16px;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    * {
+      -webkit-overflow-scrolling: touch;
+    }
+  }
+}
+
+.hacker * {
+  font-family: 'Courier New', Courier, monospace !important;
+}
+
+.hacker body,
+.hacker #root {
+  background-color: #000 !important;
+  color: #00ff41 !important;
+}
+
+.hacker .bg-white,
+.hacker .bg-gray-50,
+.hacker .bg-gray-100 {
+  background-color: #0a0a0a !important;
+}
+
+.hacker .bg-gray-800,
+.hacker .bg-gray-900 {
+  background-color: #000 !important;
+}
+
+.hacker .text-gray-800,
+.hacker .text-gray-900,
+.hacker .text-gray-700,
+.hacker .text-gray-600,
+.hacker .text-gray-500,
+.hacker .text-gray-400,
+.hacker .text-gray-300,
+.hacker .text-gray-200 {
+  color: #00ff41 !important;
+}
+
+.hacker .border-gray-200,
+.hacker .border-gray-300,
+.hacker .border-gray-700 {
+  border-color: rgba(0, 255, 65, 0.35) !important;
+}
+
+.hacker .text-gray-500,
+.hacker .text-gray-400 {
+  color: #00cc33 !important;
+}
+
+.hacker .text-blue-600,
+.hacker .text-blue-700,
+.hacker .text-blue-400,
+.hacker .text-blue-300 {
+  color: #00ff41 !important;
+}
+
+.hacker .text-red-600,
+.hacker .text-red-400 {
+  color: #ff4444 !important;
+}
+
+.hacker .text-purple-600,
+.hacker .text-purple-400 {
+  color: #00e5cc !important;
+}
+
+.hacker header {
+  background: #000 !important;
+  border-bottom: 1px solid #00ff41 !important;
+}
+
+.hacker footer {
+  background: #000 !important;
+  border-top: 1px solid #00ff41 !important;
+}
